@@ -65,7 +65,7 @@ side = "BOTH"
 [[dependencies."${mod_id}"]]
 modId="createcybernetics"
 type="required"
-versionRange="[0.4.0b,)"
+versionRange="[0.5.3,)"
 ordering="NONE"
 side="BOTH"
 

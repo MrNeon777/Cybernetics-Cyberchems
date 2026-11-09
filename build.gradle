@@ -103,7 +103,9 @@ sourceSets.main.resources { srcDir 'src/generated/resources' }
 
 
 dependencies {
-    implementation "curse.maven:cybernetics-1430192:8435586"
+    //implementation "com.perigrine3.createcybernetics:createcybernetics:${cybernetics_version}"
+
+    implementation files("libs/createcybernetics-0.5.3-neoforge-1.21.1-PRERELEASE7.jar")
     implementation ("curse.maven:jei-238222:6589027")
 
     implementation "curse.maven:create-328085:7408951"
