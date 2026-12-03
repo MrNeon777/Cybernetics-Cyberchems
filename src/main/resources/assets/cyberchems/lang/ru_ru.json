@@ -1,0 +1,62 @@
+{
+  "item.cyberchems.roid_autoinjector": "Автоинжектор стероидов",
+  "item.cyberchems.roid_autoinjector.duration": "Стероиды (20:00)",
+  "item.cyberchems.roid_autoinjector.desc": "Инъекция продлевает действие препарата до полного дня",
+
+  "item.cyberchems.stim_autoinjector": "Автоинжектор стимулятора",
+  "item.cyberchems.stim_autoinjector.duration": "Стимулятор (20:00)",
+  "item.cyberchems.stim_autoinjector.desc": "Инъекция продлевает действие препарата до полного дня",
+
+  "item.cyberchems.blacklace_autoinjector": "Автоинжектор чёрной дури",
+  "item.cyberchems.blacklace_autoinjector.duration": "Чёрная дурь (20:00)",
+  "item.cyberchems.blacklace_autoinjector.desc": "Инъекция продлевает действие препарата до полного дня",
+
+  "item.cyberchems.immunoboost_autoinjector": "Автоинжектор иммуностимулятора",
+  "item.cyberchems.immunoboost_autoinjector.duration": "иммуностимулятор (20:00)",
+  "item.cyberchems.immunoboost_autoinjector.desc": "Инъекция продлевает действие препарата до полного дня",
+
+  "item.cyberchems.warp_autoinjector": "Автоинжектор искажения",
+  "item.cyberchems.warp_autoinjector.duration": "Искажение",
+
+  "item.cyberchems.addictol_autoinjector": "Автоинжектор аддиктола",
+  "item.cyberchems.addictol_autoinjector.duration": "Аддиктол (10:00)",
+  "item.cyberchems.addictol_autoinjector.desc": "Инъекция сокращает продолжительность до половины дня",
+
+  "item.minecraft.potion.effect.roid_potion": "Зелье стероидов",
+  "item.minecraft.splash_potion.effect.roid_potion": "Взрывное зелье стероидов",
+  "item.minecraft.lingering_potion.effect.roid_potion": "Туманное зелье стероидов",
+  "item.minecraft.tipped_arrow.effect.roid_potion": "Стрела стероидов",
+  "item.minecraft.potion.effect.stim_potion": "Зелье стимулятора",
+  "item.minecraft.splash_potion.effect.stim_potion": "Взрывное зелье стимулятора",
+  "item.minecraft.lingering_potion.effect.stim_potion": "Туманное зелье стимулятора",
+  "item.minecraft.tipped_arrow.effect.stim_potion": "Стрела стимулятора",
+  "item.minecraft.potion.effect.blacklace_potion": "Зелье чёрной дури",
+  "item.minecraft.splash_potion.effect.blacklace_potion": "Взрывное зелье чёрной дури",
+  "item.minecraft.lingering_potion.effect.blacklace_potion": "Туманное зелье чёрной дури",
+  "item.minecraft.tipped_arrow.effect.blacklace_potion": "Стрела чёрной дури",
+  "item.minecraft.potion.effect.immunoboost_potion": "Зелье иммуностимулятора",
+  "item.minecraft.splash_potion.effect.immunoboost_potion": "Взрывное зелье иммуностимулятора",
+  "item.minecraft.lingering_potion.effect.immunoboost_potion": "Туманное зелье иммуностимулятора",
+  "item.minecraft.tipped_arrow.effect.immunoboost_potion": "Стрела иммуностимулятора",
+  "item.minecraft.potion.effect.warp_potion": "Зелье искажения",
+  "item.minecraft.splash_potion.effect.warp_potion": "Взрывное зелье искажения",
+  "item.minecraft.lingering_potion.effect.warp_potion": "Туманное зелье искажения",
+  "item.minecraft.tipped_arrow.effect.warp_potion": "Стрела искажения",
+  "item.minecraft.potion.effect.addictol_potion": "Зелье аддиктола",
+  "item.minecraft.splash_potion.effect.addictol_potion": "Взрывное зелье аддиктола",
+  "item.minecraft.lingering_potion.effect.addictol_potion": "Туманное зелье аддиктола",
+  "item.minecraft.tipped_arrow.effect.addictol_potion": "Стрела аддиктола",
+
+
+
+
+
+  "effect.cyberchems.roid": "Стероиды",
+  "effect.cyberchems.stim": "Стимулятор",
+  "effect.cyberchems.blacklace": "Чёрной дурь",
+  "effect.cyberchems.immunoboost": "Иммуностимулятор",
+  "effect.cyberchems.warp": "Искажение",
+  "effect.cyberchems.addictol": "Аддиктол",
+
+  "effect.cyberchems.addiction": "Зависимость"
+}
